@@ -1,0 +1,3 @@
+1. create project and app in Django 
+2. create api for chatbot
+so go to openrouter website, then create api and paste it in setting.py 
